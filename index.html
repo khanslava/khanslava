@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Solutions - Профессиональные IT услуги</title>
+    <meta name="description" content="Профессиональные IT услуги: разработка сайтов, мобильных приложений, системное администрирование и техподдержка">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code"></i>
+                <span>IT Solutions</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Услуги</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Портфолио</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">О нас</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Контакты</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный раздел -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Профессиональные <span class="accent">IT решения</span> для вашего бизнеса</h1>
+                <p class="hero-description">Мы создаем современные веб-приложения, мобильные решения и предоставляем комплексные IT-услуги для развития вашего бизнеса</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Наши услуги</a>
+                    <a href="#contact" class="btn btn-secondary">Связаться с нами</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="code-animation">
+                    <div class="code-lines">
+                        <div class="line"><span class="keyword">function</span> <span class="function">createSuccess</span>() {</div>
+                        <div class="line indent1"><span class="keyword">const</span> <span class="variable">project</span> = <span class="keyword">new</span> <span class="class">Innovation</span>();</div>
+                        <div class="line indent1"><span class="keyword">return</span> project.<span class="function">build</span>();</div>
+                        <div class="line">}</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наши услуги</h2>
+                <p class="section-subtitle">Полный спектр IT-решений для вашего бизнеса</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Веб-разработка</h3>
+                    <p>Создание современных, адаптивных сайтов и веб-приложений с использованием последних технологий</p>
+                    <ul class="service-features">
+                        <li>React, Vue.js, Angular</li>
+                        <li>Node.js, Python, PHP</li>
+                        <li>Адаптивный дизайн</li>
+                        <li>SEO оптимизация</li>
+                    </ul>
+                    <div class="service-price">от 50,000 ₽</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Мобильная разработка</h3>
+                    <p>Разработка нативных и кроссплатформенных мобильных приложений для iOS и Android</p>
+                    <ul class="service-features">
+                        <li>React Native, Flutter</li>
+                        <li>Swift, Kotlin</li>
+                        <li>UI/UX дизайн</li>
+                        <li>Публикация в Store</li>
+                    </ul>
+                    <div class="service-price">от 80,000 ₽</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Системное администрирование</h3>
+                    <p>Настройка серверов, облачных решений и обеспечение безопасности IT-инфраструктуры</p>
+                    <ul class="service-features">
+                        <li>Linux/Windows серверы</li>
+                        <li>AWS, Azure, Google Cloud</li>
+                        <li>Docker, Kubernetes</li>
+                        <li>Мониторинг и безопасность</li>
+                    </ul>
+                    <div class="service-price">от 30,000 ₽</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Базы данных</h3>
+                    <p>Проектирование, оптимизация и администрирование баз данных любой сложности</p>
+                    <ul class="service-features">
+                        <li>MySQL, PostgreSQL</li>
+                        <li>MongoDB, Redis</li>
+                        <li>Оптимизация запросов</li>
+                        <li>Резервное копирование</li>
+                    </ul>
+                    <div class="service-price">от 25,000 ₽</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Цифровой маркетинг</h3>
+                    <p>SEO продвижение, настройка рекламы и аналитики для увеличения продаж</p>
+                    <ul class="service-features">
+                        <li>SEO оптимизация</li>
+                        <li>Яндекс.Директ, Google Ads</li>
+                        <li>Социальные сети</li>
+                        <li>Веб-аналитика</li>
+                    </ul>
+                    <div class="service-price">от 20,000 ₽</div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Техническая поддержка</h3>
+                    <p>Круглосуточная техническая поддержка и обслуживание IT-систем</p>
+                    <ul class="service-features">
+                        <li>24/7 поддержка</li>
+                        <li>Удаленное обслуживание</li>
+                        <li>Обновления ПО</li>
+                        <li>Консультации</li>
+                    </ul>
+                    <div class="service-price">от 15,000 ₽</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Портфолио</h2>
+                <p class="section-subtitle">Наши успешные проекты</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Все проекты</button>
+                <button class="filter-btn" data-filter="web">Веб-сайты</button>
+                <button class="filter-btn" data-filter="mobile">Мобильные приложения</button>
+                <button class="filter-btn" data-filter="system">Системы</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image web-placeholder">
+                            <i class="fas fa-globe fa-3x"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Интернет-магазин ElectroShop</h3>
+                        <p>Полнофункциональный интернет-магазин электроники с системой оплаты и доставки</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image mobile-placeholder">
+                            <i class="fas fa-mobile-alt fa-3x"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Фитнес-приложение FitTracker</h3>
+                        <p>Мобильное приложение для отслеживания тренировок и питания с интеграцией носимых устройств</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">HealthKit</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image web-placeholder">
+                            <i class="fas fa-briefcase fa-3x"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>CRM система для агентства</h3>
+                        <p>Корпоративная CRM система для управления клиентами и проектами</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="system">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image system-placeholder">
+                            <i class="fas fa-server fa-3x"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Облачная инфраструктура StartupX</h3>
+                        <p>Масштабируемая облачная инфраструктура для стартапа с высокими нагрузками</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Kubernetes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О компании -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>О нашей компании</h2>
+                    <p>Мы команда опытных IT-специалистов с более чем 8-летним опытом в разработке и внедрении цифровых решений. Наша миссия — помочь бизнесу достичь новых высот через инновационные технологии.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Успешных проектов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">8+</div>
+                            <div class="stat-label">Лет опыта</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Довольных клиентов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Техподдержка</div>
+                        </div>
+                    </div>
+                    
+                    <div class="team-skills">
+                        <h3>Наши компетенции:</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">Frontend Development</div>
+                            <div class="skill-item">Backend Development</div>
+                            <div class="skill-item">Mobile Development</div>
+                            <div class="skill-item">DevOps & Cloud</div>
+                            <div class="skill-item">Database Design</div>
+                            <div class="skill-item">UI/UX Design</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="team-placeholder">
+                        <i class="fas fa-users fa-4x"></i>
+                        <h3>Наша команда</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Свяжитесь с нами</h2>
+                <p class="section-subtitle">Готовы обсудить ваш проект? Мы всегда рады новым вызовам!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Адрес</h3>
+                            <p>г. Москва, ул. Тверская, д. 1, офис 100</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Телефон</h3>
+                            <p>+7 (495) 123-45-67</p>
+                            <p>+7 (905) 123-45-67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@itsolutions.ru</p>
+                            <p>sales@itsolutions.ru</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Рабочие часы</h3>
+                            <p>Пн-Пт: 9:00 - 18:00</p>
+                            <p>Сб-Вс: По договоренности</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Телефон">
+                            </div>
+                            <div class="form-group">
+                                <select id="service" name="service" required>
+                                    <option value="">Выберите услугу</option>
+                                    <option value="web">Веб-разработка</option>
+                                    <option value="mobile">Мобильная разработка</option>
+                                    <option value="system">Системное администрирование</option>
+                                    <option value="database">Работа с базами данных</option>
+                                    <option value="marketing">Цифровой маркетинг</option>
+                                    <option value="support">Техническая поддержка</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Расскажите о вашем проекте" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code"></i>
+                        <span>IT Solutions</span>
+                    </div>
+                    <p>Профессиональные IT-решения для развития вашего бизнеса. Создаем будущее вместе с вами.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Веб-разработка</a></li>
+                        <li><a href="#services">Мобильные приложения</a></li>
+                        <li><a href="#services">Системное администрирование</a></li>
+                        <li><a href="#services">Техническая поддержка</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Компания</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#portfolio">Портфолио</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                        <p><i class="fas fa-envelope"></i> info@itsolutions.ru</p>
+                        <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Тверская, д. 1</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 IT Solutions. Все права защищены.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
